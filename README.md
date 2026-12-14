@@ -21,3 +21,16 @@ Data is stored on the phone with Room (SQLite). The screens use Jetpack Compose.
 | `app/src/main/java/com/example/shop/Data.kt` | Tables, queries, database |
 | `app/src/main/java/com/example/shop/ShopViewModel.kt` | Actions used by the screen |
 | `app/src/main/java/com/example/shop/MainActivity.kt` | Screen and dialogs |
+
+## Build from the command line
+
+You need JDK 17 or newer and the Android SDK (open the project in Android Studio once, or set `ANDROID_HOME`).
+
+```
+./gradlew assembleDebug        # macOS or Linux
+.\gradlew.bat assembleDebug    # Windows
+```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
