@@ -16,11 +16,18 @@ Data is stored on the phone with Room (SQLite). The screens use Jetpack Compose.
 
 ## Files
 
-| File | What it holds |
+All code is in `app/src/main/java/com/example/shop/`, split into packages:
+
+| Package | What it holds |
 | --- | --- |
-| `app/src/main/java/com/example/shop/Data.kt` | Tables, queries, database |
-| `app/src/main/java/com/example/shop/ShopViewModel.kt` | Actions used by the screen |
-| `app/src/main/java/com/example/shop/MainActivity.kt` | Screen and dialogs |
+| `MainActivity.kt` | Starts the app and shows the screen |
+| `models/` | `Goods` and `Order` (the data and the database tables) |
+| `repository/` | `ShopDao` (queries), `ShopDatabase`, and `ShopRepository` (where data comes from) |
+| `viewmodel/` | `ShopViewModel` (actions the screen calls) |
+| `screens/` | `ShopScreen` (the Goods and Orders tabs) |
+| `components/` | Reusable pieces: `ItemCard`, `TextInput`, `GoodsDialog`, `OrderDialog` |
+
+A tap on the screen goes to the ViewModel, then the repository, then the database.
 
 ## Build from the command line
 
