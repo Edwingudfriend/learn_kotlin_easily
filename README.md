@@ -1,4 +1,4 @@
-# My Shop (Kotlin, Android)
+# learn_kotlin_easily
 
 A very simple shop app.
 
