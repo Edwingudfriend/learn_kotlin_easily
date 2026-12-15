@@ -8,6 +8,8 @@ A very simple shop app.
 
 Data is stored on the phone with Room (SQLite). The screens use Jetpack Compose.
 
+New to Android Studio? Read the [step-by-step guide](docs/android-studio-guide.md) first: it covers creating a project, the folder structure and running an app.
+
 ## Run it
 
 1. Open this folder in Android Studio.
