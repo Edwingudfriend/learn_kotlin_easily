@@ -1,5 +1,7 @@
 # learn_kotlin_easily
 
+[![License: MIT](https://img.shields.io/github/license/Edwingudfriend/learn_kotlin_easily)](LICENSE)
+
 A very simple shop app.
 
 - **Goods:** add, list, edit and delete items (name, price, stock).
