@@ -14,6 +14,8 @@ New to Android Studio? Read the [step-by-step guide](docs/android-studio-guide.m
 
 To create the packages and files of this app yourself, follow [Build the shop app step by step](docs/build-the-app.md).
 
+To run it, see [Run the app on an emulator or a phone](docs/run-the-app.md).
+
 ## Run it
 
 1. Open this folder in Android Studio.
